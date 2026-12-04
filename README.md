@@ -68,7 +68,6 @@ An experimental software ecosystem exploring operating system architecture, kern
 
 Current concepts and development directions:
 - RustCore — Rust-based kernel development
-- CoreXC OS — Console-oriented operating system
 - Experimental system architecture
 - Semi-open-source software ecosystem
 
