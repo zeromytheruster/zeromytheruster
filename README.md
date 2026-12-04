@@ -1,4 +1,4 @@
-# ZeroMytheruster
+# Kürşat
 
 **Software Developer | Systems Programming | Programming Language Design | Experimental Computing**
 
