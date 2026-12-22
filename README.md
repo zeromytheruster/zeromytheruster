@@ -58,7 +58,7 @@ Key aspects:
 - Standalone Windows installation
 - Ongoing language development and improvements
 
-**Current Version:** 1.1.7
+**Current Version:** 1.2.X
 
 Repository: https://github.com/zeromytheruster/basit-dili
 
